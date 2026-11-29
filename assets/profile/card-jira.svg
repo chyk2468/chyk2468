@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360">
+<defs>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#f472b6;#22d3ee;#a78bfa" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="holo" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".35" stop-color="#22d3ee"/><stop offset=".65" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".07"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7dd3fc" stroke-width=".5"/></pattern>
+<clipPath id="card"><rect width="1000" height="360" rx="14"/></clipPath>
+
+</defs>
+<style>
+.lb{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:2.5px}
+.cd{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:2px}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="360" fill="#05070d"/>
+<rect width="1000" height="360" fill="url(#grid)" opacity=".06"/>
+<ellipse cx="140" cy="60" rx="200" ry="90" fill="#f472b6" opacity=".12" filter="url(#blur)"/>
+<text x="30" y="92" style="font:800 34px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:url(#gt)">Jira AI Agent</text>
+<text x="32" y="120" style="font:500 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">Plain English in, approved Jira actions out</text>
+<text x="32" y="158" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6;letter-spacing:2.5px">PROBLEM</text>
+<text x="32" y="180" style="font:400 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Jira work takes dozens of clicks, and teams keep filing</text>
+<text x="32" y="201" style="font:400 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">duplicate tickets.</text>
+<text x="32" y="232" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:2.5px">WHAT I BUILT</text>
+<text x="32" y="254" style="font:400 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">A Groq Llama 3.3 70B agent that checks ChromaDB for similar</text>
+<text x="32" y="275" style="font:400 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">tickets, plans the actions, and runs them on Jira only after a</text>
+<text x="32" y="296" style="font:400 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">human approves.</text>
+<rect x="32" y="314" width="126" height="26" rx="13" fill="#0b1120" stroke="#f472b6" stroke-opacity=".55"/><text x="95" y="331" text-anchor="middle" style="font:600 11.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">Groq Llama 3.3</text>
+<rect x="166" y="314" width="81" height="26" rx="13" fill="#0b1120" stroke="#f472b6" stroke-opacity=".55"/><text x="206" y="331" text-anchor="middle" style="font:600 11.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">ChromaDB</text>
+<rect x="255" y="314" width="81" height="26" rx="13" fill="#0b1120" stroke="#f472b6" stroke-opacity=".55"/><text x="295" y="331" text-anchor="middle" style="font:600 11.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">Jira API</text>
+<rect x="344" y="314" width="89" height="26" rx="13" fill="#0b1120" stroke="#f472b6" stroke-opacity=".55"/><text x="388" y="331" text-anchor="middle" style="font:600 11.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">Streamlit</text>
+<rect x="604" y="50" width="368" height="292" rx="12" fill="#0b1120" opacity=".7" stroke="#1e293b"/>
+<line x1="626" y1="89" x2="626" y2="313" stroke="#1e293b" stroke-width="2"/>
+<line x1="626" y1="89" x2="626" y2="313" stroke="#f472b6" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="24;0" dur=".8s" repeatCount="indefinite"/></line>
+<rect x="640" y="72" width="310" height="34" rx="8" fill="#05070d" stroke="#f472b6" stroke-opacity=".25"><animate attributeName="stroke-opacity" values="0.25;1;0.25;0.25" keyTimes="0;0.03;0.18;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="626" cy="89" r="5" fill="#05070d" stroke="#f472b6" stroke-width="2"/>
+<text x="654" y="94" style="font:700 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6">01</text><text x="684" y="94" style="font:500 14px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Plain-English request</text>
+<rect x="640" y="128" width="310" height="34" rx="8" fill="#05070d" stroke="#f472b6" stroke-opacity=".25"><animate attributeName="stroke-opacity" values="0.25;0.25;1;0.25;0.25" keyTimes="0;0.2;0.23;0.38;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="626" cy="145" r="5" fill="#05070d" stroke="#f472b6" stroke-width="2"/>
+<text x="654" y="150" style="font:700 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6">02</text><text x="684" y="150" style="font:500 14px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">LLM plans actions</text>
+<rect x="640" y="184" width="310" height="34" rx="8" fill="#05070d" stroke="#f472b6" stroke-opacity=".25"><animate attributeName="stroke-opacity" values="0.25;0.25;1;0.25;0.25" keyTimes="0;0.4;0.43;0.58;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="626" cy="201" r="5" fill="#05070d" stroke="#f472b6" stroke-width="2"/>
+<text x="654" y="206" style="font:700 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6">03</text><text x="684" y="206" style="font:500 14px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Duplicate check</text>
+<rect x="640" y="240" width="310" height="34" rx="8" fill="#05070d" stroke="#f472b6" stroke-opacity=".25"><animate attributeName="stroke-opacity" values="0.25;0.25;1;0.25;0.25" keyTimes="0;0.6;0.63;0.78;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="626" cy="257" r="5" fill="#05070d" stroke="#f472b6" stroke-width="2"/>
+<text x="654" y="262" style="font:700 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6">04</text><text x="684" y="262" style="font:500 14px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Human approves</text>
+<rect x="640" y="296" width="310" height="34" rx="8" fill="#05070d" stroke="#f472b6" stroke-opacity=".25"><animate attributeName="stroke-opacity" values="0.25;0.25;1;0.25;0.25" keyTimes="0;0.8;0.83;0.98;1" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="626" cy="313" r="5" fill="#05070d" stroke="#f472b6" stroke-width="2"/>
+<text x="654" y="318" style="font:700 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6">05</text><text x="684" y="318" style="font:500 14px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Jira API executes</text>
+<circle r="5" fill="#fff" filter="url(#glow)"><animateMotion path="M626,89 L626,313" keyPoints="0;1;1" keyTimes="0;.8;1" calcMode="linear" dur="5s" repeatCount="indefinite"/></circle>
+<rect x="0" y="-80" width="1000" height="80" fill="url(#scan)"><animate attributeName="y" values="-80;360" dur="5s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="360" fill="url(#vig)"/>
+</g>
+<rect x="1" y="1" width="998" height="358" rx="14" fill="none" stroke="url(#holo)" stroke-width="1.6" opacity=".9"/>
+<path d="M10,28 L10,10 L28,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,28 L990,10 L972,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M10,332 L10,350 L28,350" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,332 L990,350 L972,350" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="30" y="32" class="lb">// FLAGSHIP_03</text><g><text x="970" y="32" text-anchor="end" class="cd">SHIPPED · PUBLIC REPO</text><circle cx="777" cy="28" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle></g>
+</svg>

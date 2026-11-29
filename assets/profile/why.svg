@@ -1,34 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230">
 <defs>
-<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#22d3ee;#a78bfa" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#22d3ee" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
-<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-width=".5"/></pattern>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#f472b6;#22d3ee;#a78bfa" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="holo" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".35" stop-color="#22d3ee"/><stop offset=".65" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".07"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7dd3fc" stroke-width=".5"/></pattern>
+<clipPath id="card"><rect width="1000" height="230" rx="14"/></clipPath>
 
 </defs>
-<rect width="1000" height="210" rx="18" fill="#0d1117"/>
-<rect width="1000" height="210" rx="18" fill="url(#grid)" opacity=".05"/>
 <style>
-.t{font:700 20px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e6edf3}.b{font:400 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#c9d1d9}
-.p{stroke-opacity:.35;stroke-width:1.5;animation:g 6s ease-in-out infinite}
-@keyframes g{0%,100%{stroke-opacity:.35;stroke-width:1.5}15%{stroke-opacity:1;stroke-width:2.5}33%{stroke-opacity:.35;stroke-width:1.5}}
-</style><g>
-<rect x="20" y="16" width="306" height="178" rx="16" fill="#161b22" stroke="#a78bfa" class="p" style="animation-delay:0.0s"/>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="0.0s" repeatCount="indefinite"/>
-<circle cx="68" cy="62" r="26" fill="#a78bfa" opacity=".16"/><text x="68" y="71" text-anchor="middle" style="font-size:26px">🚀</text></g>
-<text x="108" y="70" class="t">Ships end to end</text>
-<text x="48" y="112" class="b">From idea to a working product: model,</text><text x="48" y="135" class="b">API, UI and Docker deploy, all by</text><text x="48" y="158" class="b">myself.</text>
-</g><g>
-<rect x="347" y="16" width="306" height="178" rx="16" fill="#161b22" stroke="#22d3ee" class="p" style="animation-delay:2.0s"/>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="0.5s" repeatCount="indefinite"/>
-<circle cx="395" cy="62" r="26" fill="#22d3ee" opacity=".16"/><text x="395" y="71" text-anchor="middle" style="font-size:26px">🔒</text></g>
-<text x="435" y="70" class="t">Privacy-first AI</text>
-<text x="375" y="112" class="b">RAG pipelines and LLM agents that run</text><text x="375" y="135" class="b">offline on your own machine, no data</text><text x="375" y="158" class="b">leaves.</text>
-</g><g>
-<rect x="674" y="16" width="306" height="178" rx="16" fill="#161b22" stroke="#34d399" class="p" style="animation-delay:4.0s"/>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3s" begin="1.0s" repeatCount="indefinite"/>
-<circle cx="722" cy="62" r="26" fill="#34d399" opacity=".16"/><text x="722" y="71" text-anchor="middle" style="font-size:26px">🔌</text></g>
-<text x="762" y="70" class="t">Hardware to cloud</text>
-<text x="702" y="112" class="b">From ESP32 sensor firmware to YOLO</text><text x="702" y="135" class="b">vision pipelines to multi-step LLM</text><text x="702" y="158" class="b">agents.</text>
+.lb{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:2.5px}
+.cd{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:2px}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="230" fill="#05070d"/>
+<rect width="1000" height="230" fill="url(#grid)" opacity=".06"/>
+<rect x="30" y="52" width="300" height="156" rx="12" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".3"><animate attributeName="stroke-opacity" values="0.3;1;0.3;0.3" keyTimes="0;0.06;0.25;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="314" y="118" text-anchor="end" style="font:800 60px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:none;stroke:#22d3ee;stroke-width:1.2" opacity=".28">01</text>
+<text x="50" y="80" style="font:600 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:2px">MODULE_01</text>
+<text x="50" y="112" style="font:800 21px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Ships end to end</text>
+<text x="50" y="150" style="font:400 14.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">Idea to working product: model, API,</text>
+<text x="50" y="171" style="font:400 14.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">UI and Docker deploy, done solo.</text>
+<rect x="348" y="52" width="300" height="156" rx="12" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".3"><animate attributeName="stroke-opacity" values="0.3;0.3;1;0.3;0.3" keyTimes="0;0.3333;0.3933;0.5833;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="632" y="118" text-anchor="end" style="font:800 60px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:none;stroke:#a78bfa;stroke-width:1.2" opacity=".28">02</text>
+<text x="368" y="80" style="font:600 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#a78bfa;letter-spacing:2px">MODULE_02</text>
+<text x="368" y="112" style="font:800 21px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Privacy-first AI</text>
+<text x="368" y="150" style="font:400 14.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">RAG and LLM agents that run fully</text>
+<text x="368" y="171" style="font:400 14.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">offline. Your data never leaves.</text>
+<rect x="666" y="52" width="300" height="156" rx="12" fill="#0b1120" stroke="#f472b6" stroke-opacity=".3"><animate attributeName="stroke-opacity" values="0.3;0.3;1;0.3;0.3" keyTimes="0;0.6667;0.7267;0.9167;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="950" y="118" text-anchor="end" style="font:800 60px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:none;stroke:#f472b6;stroke-width:1.2" opacity=".28">03</text>
+<text x="686" y="80" style="font:600 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6;letter-spacing:2px">MODULE_03</text>
+<text x="686" y="112" style="font:800 21px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Hardware to cloud</text>
+<text x="686" y="150" style="font:400 14.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">ESP32 sensor firmware, YOLO vision</text>
+<text x="686" y="171" style="font:400 14.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">pipelines and multi-step LLM agents.</text>
+<rect x="0" y="-80" width="1000" height="80" fill="url(#scan)"><animate attributeName="y" values="-80;230" dur="5s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="230" fill="url(#vig)"/>
 </g>
-<rect x=".5" y=".5" width="999" height="209" rx="18" fill="none" stroke="#30363d"/>
+<rect x="1" y="1" width="998" height="228" rx="14" fill="none" stroke="url(#holo)" stroke-width="1.6" opacity=".9"/>
+<path d="M10,28 L10,10 L28,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,28 L990,10 L972,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M10,202 L10,220 L28,220" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,202 L990,220 L972,220" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="30" y="32" class="lb">// WHY_HIRE_ME</text><g><text x="970" y="32" text-anchor="end" class="cd">3 MODULES LOADED</text><circle cx="820" cy="28" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle></g>
 </svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">
+<defs>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#f472b6;#22d3ee;#a78bfa" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="holo" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".35" stop-color="#22d3ee"/><stop offset=".65" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".07"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7dd3fc" stroke-width=".5"/></pattern>
+<clipPath id="card"><rect width="1000" height="440" rx="14"/></clipPath>
+
+</defs>
+<style>
+.lb{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:2.5px}
+.cd{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:2px}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="440" fill="#05070d"/>
+<rect width="1000" height="440" fill="url(#grid)" opacity=".06"/>
+<circle cx="500" cy="236" r="96" fill="none" stroke="#1e293b" stroke-dasharray="2 7"><animateTransform attributeName="transform" type="rotate" from="0 500 236" to="360 500 236" dur="40s" repeatCount="indefinite"/></circle>
+<ellipse cx="500" cy="236" rx="160" ry="120" fill="#a78bfa" opacity=".14" filter="url(#blur)"/>
+<path d="M500,236 L318,130" stroke="#22d3ee" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="5 6" fill="none"><animate attributeName="stroke-dashoffset" values="22;0" dur="1s" repeatCount="indefinite"/></path>
+<circle r="4" fill="#22d3ee" filter="url(#glow)"><animateMotion path="M500,236 L318,130" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<path d="M230,130 C205,130 205,73 180,73" stroke="#22d3ee" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#22d3ee"><animateMotion path="M230,130 C205,130 205,73 180,73" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<rect x="44" y="59" width="136" height="28" rx="14" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".5"/><text x="112" y="78" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">LangChain</text>
+<path d="M230,130 C205,130 205,111 180,111" stroke="#22d3ee" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#22d3ee"><animateMotion path="M230,130 C205,130 205,111 180,111" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<rect x="44" y="97" width="136" height="28" rx="14" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".5"/><text x="112" y="116" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">Groq · Gemini</text>
+<path d="M230,130 C205,130 205,149 180,149" stroke="#22d3ee" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#22d3ee"><animateMotion path="M230,130 C205,130 205,149 180,149" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<rect x="44" y="135" width="136" height="28" rx="14" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".5"/><text x="112" y="154" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">FAISS · Chroma</text>
+<path d="M230,130 C205,130 205,187 180,187" stroke="#22d3ee" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#22d3ee"><animateMotion path="M230,130 C205,130 205,187 180,187" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<rect x="44" y="173" width="136" height="28" rx="14" fill="#0b1120" stroke="#22d3ee" stroke-opacity=".5"/><text x="112" y="192" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">llama.cpp</text>
+<rect x="230" y="110" width="176" height="40" rx="10" fill="#05070d" stroke="#22d3ee" stroke-width="1.6" filter="url(#glow)"/><text x="318" y="135" text-anchor="middle" style="font:700 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:1px">LLM AGENTS + RAG</text>
+<path d="M500,236 L682,130" stroke="#a78bfa" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="5 6" fill="none"><animate attributeName="stroke-dashoffset" values="22;0" dur="1s" repeatCount="indefinite"/></path>
+<circle r="4" fill="#a78bfa" filter="url(#glow)"><animateMotion path="M500,236 L682,130" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="4s" begin="0.25s" repeatCount="indefinite"/></circle>
+<path d="M770,130 C795,130 795,73 820,73" stroke="#a78bfa" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#a78bfa"><animateMotion path="M770,130 C795,130 795,73 820,73" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.25s" repeatCount="indefinite"/></circle>
+<rect x="820" y="59" width="136" height="28" rx="14" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".5"/><text x="888" y="78" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">YOLOv8</text>
+<path d="M770,130 C795,130 795,111 820,111" stroke="#a78bfa" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#a78bfa"><animateMotion path="M770,130 C795,130 795,111 820,111" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.25s" repeatCount="indefinite"/></circle>
+<rect x="820" y="97" width="136" height="28" rx="14" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".5"/><text x="888" y="116" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">OpenCV</text>
+<path d="M770,130 C795,130 795,149 820,149" stroke="#a78bfa" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#a78bfa"><animateMotion path="M770,130 C795,130 795,149 820,149" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.25s" repeatCount="indefinite"/></circle>
+<rect x="820" y="135" width="136" height="28" rx="14" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".5"/><text x="888" y="154" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">supervision</text>
+<path d="M770,130 C795,130 795,187 820,187" stroke="#a78bfa" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#a78bfa"><animateMotion path="M770,130 C795,130 795,187 820,187" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.25s" repeatCount="indefinite"/></circle>
+<rect x="820" y="173" width="136" height="28" rx="14" fill="#0b1120" stroke="#a78bfa" stroke-opacity=".5"/><text x="888" y="192" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">Real-ESRGAN</text>
+<rect x="594" y="110" width="176" height="40" rx="10" fill="#05070d" stroke="#a78bfa" stroke-width="1.6" filter="url(#glow)"/><text x="682" y="135" text-anchor="middle" style="font:700 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#a78bfa;letter-spacing:1px">COMPUTER VISION</text>
+<path d="M500,236 L318,342" stroke="#f472b6" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="5 6" fill="none"><animate attributeName="stroke-dashoffset" values="22;0" dur="1s" repeatCount="indefinite"/></path>
+<circle r="4" fill="#f472b6" filter="url(#glow)"><animateMotion path="M500,236 L318,342" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<path d="M230,342 C205,342 205,285 180,285" stroke="#f472b6" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#f472b6"><animateMotion path="M230,342 C205,342 205,285 180,285" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<rect x="44" y="271" width="136" height="28" rx="14" fill="#0b1120" stroke="#f472b6" stroke-opacity=".5"/><text x="112" y="290" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">PyTorch</text>
+<path d="M230,342 C205,342 205,323 180,323" stroke="#f472b6" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#f472b6"><animateMotion path="M230,342 C205,342 205,323 180,323" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<rect x="44" y="309" width="136" height="28" rx="14" fill="#0b1120" stroke="#f472b6" stroke-opacity=".5"/><text x="112" y="328" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">scikit-learn</text>
+<path d="M230,342 C205,342 205,361 180,361" stroke="#f472b6" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#f472b6"><animateMotion path="M230,342 C205,342 205,361 180,361" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<rect x="44" y="347" width="136" height="28" rx="14" fill="#0b1120" stroke="#f472b6" stroke-opacity=".5"/><text x="112" y="366" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">TensorFlow</text>
+<path d="M230,342 C205,342 205,399 180,399" stroke="#f472b6" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#f472b6"><animateMotion path="M230,342 C205,342 205,399 180,399" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+<rect x="44" y="385" width="136" height="28" rx="14" fill="#0b1120" stroke="#f472b6" stroke-opacity=".5"/><text x="112" y="404" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">SHAP · XAI</text>
+<rect x="230" y="322" width="176" height="40" rx="10" fill="#05070d" stroke="#f472b6" stroke-width="1.6" filter="url(#glow)"/><text x="318" y="347" text-anchor="middle" style="font:700 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#f472b6;letter-spacing:1px">ML + DEEP LEARNING</text>
+<path d="M500,236 L682,342" stroke="#4ade80" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="5 6" fill="none"><animate attributeName="stroke-dashoffset" values="22;0" dur="1s" repeatCount="indefinite"/></path>
+<circle r="4" fill="#4ade80" filter="url(#glow)"><animateMotion path="M500,236 L682,342" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="4s" begin="0.75s" repeatCount="indefinite"/></circle>
+<path d="M770,342 C795,342 795,285 820,285" stroke="#4ade80" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#4ade80"><animateMotion path="M770,342 C795,342 795,285 820,285" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.75s" repeatCount="indefinite"/></circle>
+<rect x="820" y="271" width="136" height="28" rx="14" fill="#0b1120" stroke="#4ade80" stroke-opacity=".5"/><text x="888" y="290" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">FastAPI</text>
+<path d="M770,342 C795,342 795,323 820,323" stroke="#4ade80" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#4ade80"><animateMotion path="M770,342 C795,342 795,323 820,323" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.75s" repeatCount="indefinite"/></circle>
+<rect x="820" y="309" width="136" height="28" rx="14" fill="#0b1120" stroke="#4ade80" stroke-opacity=".5"/><text x="888" y="328" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">React · Next.js</text>
+<path d="M770,342 C795,342 795,361 820,361" stroke="#4ade80" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#4ade80"><animateMotion path="M770,342 C795,342 795,361 820,361" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.75s" repeatCount="indefinite"/></circle>
+<rect x="820" y="347" width="136" height="28" rx="14" fill="#0b1120" stroke="#4ade80" stroke-opacity=".5"/><text x="888" y="366" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">Docker</text>
+<path d="M770,342 C795,342 795,399 820,399" stroke="#4ade80" stroke-opacity=".28" stroke-width="1.2" fill="none"/>
+<circle r="2.6" fill="#4ade80"><animateMotion path="M770,342 C795,342 795,399 820,399" keyPoints="0;0;1;1" keyTimes="0;.4;.75;1" calcMode="linear" dur="4s" begin="0.75s" repeatCount="indefinite"/></circle>
+<rect x="820" y="385" width="136" height="28" rx="14" fill="#0b1120" stroke="#4ade80" stroke-opacity=".5"/><text x="888" y="404" text-anchor="middle" style="font:600 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#e2e8f0">ESP32 · Arduino</text>
+<rect x="594" y="322" width="176" height="40" rx="10" fill="#05070d" stroke="#4ade80" stroke-width="1.6" filter="url(#glow)"/><text x="682" y="347" text-anchor="middle" style="font:700 12px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#4ade80;letter-spacing:1px">FULL STACK + IoT</text>
+<circle cx="500" cy="236" r="44" fill="none" stroke="#22d3ee" stroke-width="2"><animate attributeName="r" values="44;80" dur="2.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="500" cy="236" r="44" fill="url(#gt)"/><text x="500" y="243" text-anchor="middle" style="font:800 20px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#05070d;letter-spacing:2px">YASH</text>
+<rect x="0" y="-80" width="1000" height="80" fill="url(#scan)"><animate attributeName="y" values="-80;440" dur="5s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="440" fill="url(#vig)"/>
+</g>
+<rect x="1" y="1" width="998" height="438" rx="14" fill="none" stroke="url(#holo)" stroke-width="1.6" opacity=".9"/>
+<path d="M10,28 L10,10 L28,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,28 L990,10 L972,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M10,412 L10,430 L28,430" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,412 L990,430 L972,430" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="30" y="32" class="lb">// NEURAL_STACK</text><g><text x="970" y="32" text-anchor="end" class="cd">4 DOMAINS · 20 TOOLS</text><circle cx="786" cy="28" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle></g>
+</svg>

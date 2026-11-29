@@ -1,50 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 215" width="1000" height="215">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
 <defs>
-<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#22d3ee;#a78bfa" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#22d3ee" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
-<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
-<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-width=".5"/></pattern>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#f472b6;#22d3ee" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#f472b6;#22d3ee;#a78bfa" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
+<linearGradient id="holo" gradientUnits="objectBoundingBox" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".35" stop-color="#22d3ee"/><stop offset=".65" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/>
+<animateTransform attributeName="gradientTransform" type="rotate" from="0 .5 .5" to="360 .5 .5" dur="7s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#22d3ee" stop-opacity=".07"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7dd3fc" stroke-width=".5"/></pattern>
+<clipPath id="card"><rect width="1000" height="250" rx="14"/></clipPath>
 
 </defs>
-<rect width="1000" height="215" rx="18" fill="#0d1117"/>
-<rect width="1000" height="215" rx="18" fill="url(#grid)" opacity=".05"/>
-<style>.t{font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e6edf3}.tn{font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#7ee787}.s{font:400 13px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#8b949e}</style>
-<line x1="90" y1="70" x2="910" y2="70" stroke="#30363d" stroke-width="4" stroke-linecap="round"/><line x1="90" y1="70" x2="90" y2="70" stroke="url(#gt)" stroke-width="4" stroke-linecap="round"><animate attributeName="x2" values="90;910;910" keyTimes="0;.85;1" dur="7s" repeatCount="indefinite"/></line><g>
-<circle cx="90" cy="70" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
-<circle cx="90" cy="70" r="6" fill="#a78bfa" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.000;0.020;1" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="90" cy="70" r="13" fill="none" stroke="#a78bfa"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.000;0.100;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.000;0.100;1" dur="7s" repeatCount="indefinite"/></circle>
-<text x="90" y="118" text-anchor="middle" class="t">B.Tech CSE</text>
-<text x="90" y="165" text-anchor="middle" class="s">AI and ML</text><text x="90" y="182" text-anchor="middle" class="s">specialisation</text>
-</g><g>
-<circle cx="254" cy="70" r="13" fill="#0d1117" stroke="#22d3ee" stroke-width="3"/>
-<circle cx="254" cy="70" r="6" fill="#22d3ee" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.170;0.190;1" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="254" cy="70" r="13" fill="none" stroke="#22d3ee"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.170;0.270;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.170;0.270;1" dur="7s" repeatCount="indefinite"/></circle>
-<text x="254" y="118" text-anchor="middle" class="t">CS50 AI</text>
-<text x="254" y="165" text-anchor="middle" class="s">Search, games,</text><text x="254" y="182" text-anchor="middle" class="s">logic, learning</text>
-</g><g>
-<circle cx="418" cy="70" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
-<circle cx="418" cy="70" r="6" fill="#a78bfa" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.340;0.360;1" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="418" cy="70" r="13" fill="none" stroke="#a78bfa"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.340;0.440;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.340;0.440;1" dur="7s" repeatCount="indefinite"/></circle>
-<text x="418" y="118" text-anchor="middle" class="t">ML and vision</text><text x="418" y="137" text-anchor="middle" class="t">builds</text>
-<text x="418" y="165" text-anchor="middle" class="s">Fake news, ECG XAI,</text><text x="418" y="182" text-anchor="middle" class="s">traffic AI</text>
-</g><g>
-<circle cx="582" cy="70" r="13" fill="#0d1117" stroke="#22d3ee" stroke-width="3"/>
-<circle cx="582" cy="70" r="6" fill="#22d3ee" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.510;0.530;1" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="582" cy="70" r="13" fill="none" stroke="#22d3ee"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.510;0.610;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.510;0.610;1" dur="7s" repeatCount="indefinite"/></circle>
-<text x="582" y="118" text-anchor="middle" class="t">LLM agents and</text><text x="582" y="137" text-anchor="middle" class="t">RAG</text>
-<text x="582" y="165" text-anchor="middle" class="s">Jira, Calendar,</text><text x="582" y="182" text-anchor="middle" class="s">MailMind, RAG</text>
-</g><g>
-<circle cx="746" cy="70" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
-<circle cx="746" cy="70" r="6" fill="#a78bfa" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.680;0.700;1" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="746" cy="70" r="13" fill="none" stroke="#a78bfa"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.680;0.780;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.680;0.780;1" dur="7s" repeatCount="indefinite"/></circle>
-<text x="746" y="118" text-anchor="middle" class="t">Flagship systems</text>
-<text x="746" y="165" text-anchor="middle" class="s">CogniOS and Veridex</text>
-</g><g>
-<circle cx="910" cy="70" r="13" fill="#0d1117" stroke="#3fb950" stroke-width="3"/>
-<circle cx="910" cy="70" r="6" fill="#3fb950" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.850;0.870;1" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="910" cy="70" r="13" fill="none" stroke="#3fb950"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.850;0.950;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.850;0.950;1" dur="7s" repeatCount="indefinite"/></circle>
-<text x="910" y="118" text-anchor="middle" class="tn">Next: your team</text>
-<text x="910" y="165" text-anchor="middle" class="s">AI/ML or Software</text><text x="910" y="182" text-anchor="middle" class="s">Engineer</text>
+<style>
+.lb{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#22d3ee;letter-spacing:2.5px}
+.cd{font:600 11px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:2px}
+</style>
+<g clip-path="url(#card)">
+<rect width="1000" height="250" fill="#05070d"/>
+<rect width="1000" height="250" fill="url(#grid)" opacity=".06"/>
+<line x1="100" y1="104" x2="900" y2="104" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+<line x1="100" y1="104" x2="100" y2="104" stroke="url(#gt)" stroke-width="4" stroke-linecap="round" filter="url(#glow)"><animate attributeName="x2" values="100;900;900" keyTimes="0;0.85;1" dur="7s" repeatCount="indefinite"/></line>
+<circle cx="100" cy="104" r="13" fill="#05070d" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="100" cy="104" r="6" fill="#22d3ee"><animate attributeName="opacity" values="0.2;1;1" keyTimes="0;0.02;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="100" cy="104" r="13" fill="none" stroke="#22d3ee" opacity="0"><animate attributeName="r" values="13;30;30" keyTimes="0;0.1;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.1;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="100" y="70" text-anchor="middle" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:1.5px">STAGE_01</text>
+<text x="100" y="150" text-anchor="middle" style="font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">B.Tech CSE</text>
+<text x="100" y="180" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">AI and ML</text>
+<text x="100" y="197" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">specialisation</text>
+<circle cx="260" cy="104" r="13" fill="#05070d" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="260" cy="104" r="6" fill="#a78bfa"><animate attributeName="opacity" values="0.2;0.2;1;1" keyTimes="0;0.17;0.19;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="260" cy="104" r="13" fill="none" stroke="#a78bfa" opacity="0"><animate attributeName="r" values="13;13;30;30" keyTimes="0;0.17;0.27;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.17;0.27;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="260" y="70" text-anchor="middle" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:1.5px">STAGE_02</text>
+<text x="260" y="150" text-anchor="middle" style="font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">CS50 AI</text>
+<text x="260" y="180" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">Search, games,</text>
+<text x="260" y="197" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">logic, learning</text>
+<circle cx="420" cy="104" r="13" fill="#05070d" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="420" cy="104" r="6" fill="#22d3ee"><animate attributeName="opacity" values="0.2;0.2;1;1" keyTimes="0;0.34;0.36;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="420" cy="104" r="13" fill="none" stroke="#22d3ee" opacity="0"><animate attributeName="r" values="13;13;30;30" keyTimes="0;0.34;0.44;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.34;0.44;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="420" y="70" text-anchor="middle" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:1.5px">STAGE_03</text>
+<text x="420" y="150" text-anchor="middle" style="font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">ML + vision</text>
+<text x="420" y="180" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">Fake news, ECG XAI,</text>
+<text x="420" y="197" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">traffic AI</text>
+<circle cx="580" cy="104" r="13" fill="#05070d" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="580" cy="104" r="6" fill="#a78bfa"><animate attributeName="opacity" values="0.2;0.2;1;1" keyTimes="0;0.51;0.53;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="580" cy="104" r="13" fill="none" stroke="#a78bfa" opacity="0"><animate attributeName="r" values="13;13;30;30" keyTimes="0;0.51;0.61;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.51;0.61;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="580" y="70" text-anchor="middle" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:1.5px">STAGE_04</text>
+<text x="580" y="150" text-anchor="middle" style="font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">LLM agents + RAG</text>
+<text x="580" y="180" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">Jira, Calendar,</text>
+<text x="580" y="197" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">MailMind, RAG</text>
+<circle cx="740" cy="104" r="13" fill="#05070d" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="740" cy="104" r="6" fill="#22d3ee"><animate attributeName="opacity" values="0.2;0.2;1;1" keyTimes="0;0.68;0.7;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="740" cy="104" r="13" fill="none" stroke="#22d3ee" opacity="0"><animate attributeName="r" values="13;13;30;30" keyTimes="0;0.68;0.78;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.68;0.78;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="740" y="70" text-anchor="middle" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:1.5px">STAGE_05</text>
+<text x="740" y="150" text-anchor="middle" style="font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e2e8f0">Flagship systems</text>
+<text x="740" y="180" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">CogniOS and Veridex</text>
+<circle cx="900" cy="104" r="13" fill="#05070d" stroke="#4ade80" stroke-width="3"/>
+<circle cx="900" cy="104" r="6" fill="#4ade80"><animate attributeName="opacity" values="0.2;0.2;1;1" keyTimes="0;0.85;0.87;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="104" r="13" fill="none" stroke="#4ade80" opacity="0"><animate attributeName="r" values="13;13;30;30" keyTimes="0;0.85;0.95;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.85;0.95;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="900" y="70" text-anchor="middle" style="font:700 10.5px 'JetBrains Mono',Consolas,'SF Mono',Menlo,'Courier New',monospace;fill:#64748b;letter-spacing:1.5px">STAGE_06</text>
+<text x="900" y="150" text-anchor="middle" style="font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#4ade80">NEXT: your team</text>
+<text x="900" y="180" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">AI/ML or Software</text>
+<text x="900" y="197" text-anchor="middle" style="font:400 12.5px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#94a3b8">Engineer</text>
+<circle r="7" fill="#fff" filter="url(#glow)"><animateMotion path="M100,104 L900,104" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear" dur="7s" repeatCount="indefinite"/></circle>
+<rect x="0" y="-80" width="1000" height="80" fill="url(#scan)"><animate attributeName="y" values="-80;250" dur="5s" repeatCount="indefinite"/></rect>
+<rect width="1000" height="250" fill="url(#vig)"/>
 </g>
-<circle r="7" fill="#fff"><animateMotion path="M90,70 L910,70" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear" dur="7s" repeatCount="indefinite"/></circle>
-<rect x=".5" y=".5" width="999" height="214" rx="18" fill="none" stroke="#30363d"/>
+<rect x="1" y="1" width="998" height="248" rx="14" fill="none" stroke="url(#holo)" stroke-width="1.6" opacity=".9"/>
+<path d="M10,28 L10,10 L28,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,28 L990,10 L972,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M10,222 L10,240 L28,240" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,222 L990,240 L972,240" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<text x="30" y="32" class="lb">// LEARNING_PATH</text><g><text x="970" y="32" text-anchor="end" class="cd">STAGE 06 PENDING</text><circle cx="820" cy="28" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle></g>
 </svg>
