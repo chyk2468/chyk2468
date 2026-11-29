@@ -7,8 +7,6 @@
 <a href="mailto:chyk2468@gmail.com"><img src="./assets/contact/email.svg" width="190" alt="Email"/></a>&nbsp;
 <a href="https://bsky.app/profile/chyk2468.bsky.social"><img src="./assets/contact/bluesky.svg" width="190" alt="Bluesky"/></a>
 
-<br/><br/>
-
 <img src="./assets/profile/terminal.svg" width="100%" alt="Terminal: whoami, project scan, contribution stats, candidate checks, status available, hire --now"/>
 
 <img src="./assets/profile/stats.svg" width="100%" alt="Live GitHub telemetry: contributions and commits in the last 12 months, projects built, stars earned, and a cumulative contribution curve"/>
