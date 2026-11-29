@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 215" width="1000" height="215">
+<defs>
+<linearGradient id="gt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#22d3ee;#a78bfa" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#a78bfa;#22d3ee" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-width=".5"/></pattern>
+
+</defs>
+<rect width="1000" height="215" rx="18" fill="#0d1117"/>
+<rect width="1000" height="215" rx="18" fill="url(#grid)" opacity=".05"/>
+<style>.t{font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#e6edf3}.tn{font:700 15px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#7ee787}.s{font:400 13px 'Segoe UI',Inter,-apple-system,Helvetica,Arial,sans-serif;fill:#8b949e}</style>
+<line x1="90" y1="70" x2="910" y2="70" stroke="#30363d" stroke-width="4" stroke-linecap="round"/><line x1="90" y1="70" x2="90" y2="70" stroke="url(#gt)" stroke-width="4" stroke-linecap="round"><animate attributeName="x2" values="90;910;910" keyTimes="0;.85;1" dur="7s" repeatCount="indefinite"/></line><g>
+<circle cx="90" cy="70" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="90" cy="70" r="6" fill="#a78bfa" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.000;0.020;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="90" cy="70" r="13" fill="none" stroke="#a78bfa"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.000;0.100;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.000;0.100;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="90" y="118" text-anchor="middle" class="t">B.Tech CSE</text>
+<text x="90" y="165" text-anchor="middle" class="s">AI and ML</text><text x="90" y="182" text-anchor="middle" class="s">specialisation</text>
+</g><g>
+<circle cx="254" cy="70" r="13" fill="#0d1117" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="254" cy="70" r="6" fill="#22d3ee" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.170;0.190;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="254" cy="70" r="13" fill="none" stroke="#22d3ee"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.170;0.270;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.170;0.270;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="254" y="118" text-anchor="middle" class="t">CS50 AI</text>
+<text x="254" y="165" text-anchor="middle" class="s">Search, games,</text><text x="254" y="182" text-anchor="middle" class="s">logic, learning</text>
+</g><g>
+<circle cx="418" cy="70" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="418" cy="70" r="6" fill="#a78bfa" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.340;0.360;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="418" cy="70" r="13" fill="none" stroke="#a78bfa"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.340;0.440;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.340;0.440;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="418" y="118" text-anchor="middle" class="t">ML and vision</text><text x="418" y="137" text-anchor="middle" class="t">builds</text>
+<text x="418" y="165" text-anchor="middle" class="s">Fake news, ECG XAI,</text><text x="418" y="182" text-anchor="middle" class="s">traffic AI</text>
+</g><g>
+<circle cx="582" cy="70" r="13" fill="#0d1117" stroke="#22d3ee" stroke-width="3"/>
+<circle cx="582" cy="70" r="6" fill="#22d3ee" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.510;0.530;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="582" cy="70" r="13" fill="none" stroke="#22d3ee"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.510;0.610;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.510;0.610;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="582" y="118" text-anchor="middle" class="t">LLM agents and</text><text x="582" y="137" text-anchor="middle" class="t">RAG</text>
+<text x="582" y="165" text-anchor="middle" class="s">Jira, Calendar,</text><text x="582" y="182" text-anchor="middle" class="s">MailMind, RAG</text>
+</g><g>
+<circle cx="746" cy="70" r="13" fill="#0d1117" stroke="#a78bfa" stroke-width="3"/>
+<circle cx="746" cy="70" r="6" fill="#a78bfa" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.680;0.700;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="746" cy="70" r="13" fill="none" stroke="#a78bfa"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.680;0.780;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.680;0.780;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="746" y="118" text-anchor="middle" class="t">Flagship systems</text>
+<text x="746" y="165" text-anchor="middle" class="s">CogniOS and Veridex</text>
+</g><g>
+<circle cx="910" cy="70" r="13" fill="#0d1117" stroke="#3fb950" stroke-width="3"/>
+<circle cx="910" cy="70" r="6" fill="#3fb950" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1" keyTimes="0;0.850;0.870;1" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="910" cy="70" r="13" fill="none" stroke="#3fb950"><animate attributeName="r" values="13;13;28;28" keyTimes="0;0.850;0.950;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.9;0;0" keyTimes="0;0.850;0.950;1" dur="7s" repeatCount="indefinite"/></circle>
+<text x="910" y="118" text-anchor="middle" class="tn">Next: your team</text>
+<text x="910" y="165" text-anchor="middle" class="s">AI/ML or Software</text><text x="910" y="182" text-anchor="middle" class="s">Engineer</text>
+</g>
+<circle r="7" fill="#fff"><animateMotion path="M90,70 L910,70" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear" dur="7s" repeatCount="indefinite"/></circle>
+<rect x=".5" y=".5" width="999" height="214" rx="18" fill="none" stroke="#30363d"/>
+</svg>
