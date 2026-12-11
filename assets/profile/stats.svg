@@ -53,5 +53,5 @@
 </g>
 <rect x="1" y="1" width="998" height="278" rx="14" fill="none" stroke="url(#holo)" stroke-width="1.6" opacity=".9"/>
 <path d="M10,28 L10,10 L28,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,28 L990,10 L972,10" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M10,252 L10,270 L28,270" fill="none" stroke="#22d3ee" stroke-width="2"/><path d="M990,252 L990,270 L972,270" fill="none" stroke="#22d3ee" stroke-width="2"/>
-<text x="30" y="32" class="lb">// TELEMETRY</text><g><text x="970" y="32" text-anchor="end" class="cd">LIVE · SYNCED 2026-12-10</text><circle cx="752" cy="28" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle></g>
+<text x="30" y="32" class="lb">// TELEMETRY</text><g><text x="970" y="32" text-anchor="end" class="cd">LIVE · SYNCED 2026-12-11</text><circle cx="752" cy="28" r="4" fill="#4ade80"><animate attributeName="opacity" values="1;0" dur="1.4s" calcMode="discrete" repeatCount="indefinite"/></circle></g>
 </svg>
